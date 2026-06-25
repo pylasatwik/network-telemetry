@@ -1,0 +1,47 @@
+seed: 42
+n_sites: 10
+n_days: 21
+interval_minutes: 15
+missing_rate: 0.01
+
+site_profiles:
+  - {site_id: "site_00", profile: "urban_high"}
+  - {site_id: "site_01", profile: "urban_mid"}
+  - {site_id: "site_02", profile: "suburban"}
+  - {site_id: "site_03", profile: "suburban"}
+  - {site_id: "site_04", profile: "rural"}
+  - {site_id: "site_05", profile: "urban_high"}
+  - {site_id: "site_06", profile: "urban_mid"}
+  - {site_id: "site_07", profile: "rural"}
+  - {site_id: "site_08", profile: "suburban"}
+  - {site_id: "site_09", profile: "urban_mid"}
+
+fault_events:
+  # Training window (days 1-10) — 3 faint faults
+  - {id: "EVT_001", site: "site_02", fault_type: "F5", day_start: 3,  hour_start: 14, duration_hours: 1.0,  severity: 0.38, affected_kpis: ["uplink_interference", "signal_quality", "call_drop_rate"]}
+  - {id: "EVT_002", site: "site_06", fault_type: "F1", day_start: 7,  hour_start: 9,  duration_hours: 8.0,  severity: 0.32, affected_kpis: ["signal_quality", "call_drop_rate", "retransmission_rate"]}
+  - {id: "EVT_003", site: "site_04", fault_type: "F6", day_start: 9,  hour_start: 18, duration_hours: 3.0,  severity: 0.40, affected_kpis: ["traffic_gb", "active_users", "call_drop_rate", "latency_ms", "cpu_load"]}
+
+  # Evaluation window (days 11-21) — 22 faults
+  - {id: "EVT_004", site: "site_00", fault_type: "F1", day_start: 11, hour_start: 6,  duration_hours: 18.0, severity: 0.70, affected_kpis: ["signal_quality", "call_drop_rate", "retransmission_rate", "handover_success"]}
+  - {id: "EVT_005", site: "site_01", fault_type: "F2", day_start: 11, hour_start: 10, duration_hours: 36.0, severity: 0.52, affected_kpis: ["handover_success", "latency_ms"]}
+  - {id: "EVT_006", site: "site_02", fault_type: "F3", day_start: 12, hour_start: 2,  duration_hours: 5.0,  severity: 0.75, affected_kpis: ["supply_voltage", "unit_temperature", "cpu_load", "call_drop_rate"]}
+  - {id: "EVT_007", site: "site_03", fault_type: "F4", day_start: 12, hour_start: 13, duration_hours: 4.0,  severity: 0.85, affected_kpis: ["traffic_gb", "active_users", "call_setup_success"]}
+  - {id: "EVT_008", site: "site_04", fault_type: "F5", day_start: 13, hour_start: 8,  duration_hours: 2.0,  severity: 0.78, affected_kpis: ["uplink_interference", "signal_quality", "call_setup_success", "retransmission_rate"]}
+  - {id: "EVT_009", site: "site_05", fault_type: "F6", day_start: 13, hour_start: 19, duration_hours: 4.0,  severity: 0.68, affected_kpis: ["traffic_gb", "active_users", "call_drop_rate", "latency_ms", "cpu_load"]}
+  - {id: "EVT_010", site: "site_06", fault_type: "F1", day_start: 14, hour_start: 3,  duration_hours: 12.0, severity: 0.65, affected_kpis: ["signal_quality", "call_drop_rate", "retransmission_rate"]}
+  - {id: "EVT_011", site: "site_07", fault_type: "F2", day_start: 14, hour_start: 12, duration_hours: 24.0, severity: 0.48, affected_kpis: ["handover_success", "latency_ms"]}
+  - {id: "EVT_012", site: "site_08", fault_type: "F3", day_start: 15, hour_start: 1,  duration_hours: 6.0,  severity: 0.80, affected_kpis: ["supply_voltage", "unit_temperature", "cpu_load"]}
+  - {id: "EVT_013", site: "site_09", fault_type: "F4", day_start: 15, hour_start: 15, duration_hours: 2.5,  severity: 0.88, affected_kpis: ["traffic_gb", "active_users", "call_setup_success"]}
+  - {id: "EVT_014", site: "site_00", fault_type: "F5", day_start: 16, hour_start: 7,  duration_hours: 1.5,  severity: 0.72, affected_kpis: ["uplink_interference", "signal_quality", "retransmission_rate"]}
+  - {id: "EVT_015", site: "site_01", fault_type: "F6", day_start: 16, hour_start: 20, duration_hours: 3.0,  severity: 0.63, affected_kpis: ["traffic_gb", "active_users", "latency_ms", "cpu_load"]}
+  - {id: "EVT_016", site: "site_02", fault_type: "F1", day_start: 17, hour_start: 5,  duration_hours: 20.0, severity: 0.68, affected_kpis: ["signal_quality", "call_drop_rate", "retransmission_rate", "handover_success"]}
+  - {id: "EVT_017", site: "site_03", fault_type: "F2", day_start: 17, hour_start: 8,  duration_hours: 30.0, severity: 0.47, affected_kpis: ["handover_success", "latency_ms"]}
+  - {id: "EVT_018", site: "site_04", fault_type: "F3", day_start: 18, hour_start: 0,  duration_hours: 4.0,  severity: 0.83, affected_kpis: ["supply_voltage", "unit_temperature", "cpu_load", "call_drop_rate"]}
+  - {id: "EVT_019", site: "site_05", fault_type: "F4", day_start: 18, hour_start: 14, duration_hours: 3.0,  severity: 0.90, affected_kpis: ["traffic_gb", "active_users", "call_setup_success"]}
+  - {id: "EVT_020", site: "site_06", fault_type: "F5", day_start: 19, hour_start: 9,  duration_hours: 0.75, severity: 0.78, affected_kpis: ["uplink_interference", "signal_quality", "call_setup_success"]}
+  - {id: "EVT_021", site: "site_07", fault_type: "F6", day_start: 19, hour_start: 17, duration_hours: 4.0,  severity: 0.68, affected_kpis: ["traffic_gb", "active_users", "call_drop_rate", "cpu_load"]}
+  - {id: "EVT_022", site: "site_08", fault_type: "F1", day_start: 20, hour_start: 4,  duration_hours: 15.0, severity: 0.60, affected_kpis: ["signal_quality", "call_drop_rate", "retransmission_rate"]}
+  - {id: "EVT_023", site: "site_09", fault_type: "F2", day_start: 20, hour_start: 6,  duration_hours: 24.0, severity: 0.43, affected_kpis: ["handover_success", "latency_ms"]}
+  - {id: "EVT_024", site: "site_00", fault_type: "F3", day_start: 21, hour_start: 2,  duration_hours: 3.5,  severity: 0.74, affected_kpis: ["supply_voltage", "unit_temperature", "cpu_load"]}
+  - {id: "EVT_025", site: "site_01", fault_type: "F4", day_start: 21, hour_start: 10, duration_hours: 5.5,  severity: 0.86, affected_kpis: ["traffic_gb", "active_users", "call_setup_success"]}

@@ -1,0 +1,66 @@
+{
+  "event": {
+    "tp": 18,
+    "fp": 144,
+    "fn": 4,
+    "precision": 0.1111111111111111,
+    "recall": 0.8181818181818182,
+    "f1": 0.1956521739130435,
+    "mean_delay_min": 48.333333333333336
+  },
+  "point": {
+    "standard": {
+      "precision": 0.5849056603773585,
+      "recall": 0.544456641053787,
+      "f1": 0.5639567936327459
+    },
+    "point_adjust": {
+      "precision": 0.5849056603773585,
+      "recall": 0.544456641053787,
+      "f1": 0.5639567936327459
+    }
+  },
+  "per_archetype": {
+    "F1": {
+      "total": 4,
+      "detected": 4,
+      "recall": 1.0,
+      "mean_delay_min": 138.75
+    },
+    "F2": {
+      "total": 4,
+      "detected": 0,
+      "recall": 0.0,
+      "mean_delay_min": NaN
+    },
+    "F3": {
+      "total": 4,
+      "detected": 4,
+      "recall": 1.0,
+      "mean_delay_min": 11.25
+    },
+    "F4": {
+      "total": 4,
+      "detected": 4,
+      "recall": 1.0,
+      "mean_delay_min": 67.5
+    },
+    "F5": {
+      "total": 3,
+      "detected": 3,
+      "recall": 1.0,
+      "mean_delay_min": 0.0
+    },
+    "F6": {
+      "total": 3,
+      "detected": 3,
+      "recall": 1.0,
+      "mean_delay_min": 0.0
+    }
+  },
+  "attribution": {
+    "kpi_hit_rate": 1.0,
+    "archetype_accuracy": 0.8333333333333334
+  },
+  "mean_fa_per_site_per_day": 1.309090909090909
+}
